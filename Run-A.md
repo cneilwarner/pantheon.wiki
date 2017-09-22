@@ -1,27 +1,27 @@
 This is unedited output from a run. 
 
-GENERATION 1
+**GENERATION 1**
 
 Anand - God of comrades, captors, and warriors
 
-GENERATION 2
+**GENERATION 2**
 
 Lakshmi - Demi-Goddess of instructors, graduates, and advisers
 
-GENERATION 3
+**GENERATION 3**
 
 Kavita - Goddess of murderers and oppressors
 Gautama - God of illustrations, drawings, and rhymes
 Mukta - Goddess of journals, makers, and brimming
 
-GENERATION 4
+**GENERATION 4**
 
 Kapila - God of historians, poems, and innovators
 Agni - Demi-God of lemons, boats, and pineapples
 Malini - Demi-Goddess of apples, attacking, and invading
 Aditi - Goddess of vintners, brewers, and travelers
 
-GENERATION 5
+**GENERATION 5**
 
 Madhavi - Demi-Goddess of voices and singers
 Abha - Demi-Goddess of scriptures, ministries, and prophets
@@ -29,7 +29,7 @@ Anuja - Demi-Goddess of slavers and suspects
 Purnima - Demi-Goddess of operations and workers
 Anila - Goddess of workers, gardeners, and leaders
 
-GENERATION 6
+**GENERATION 6**
 
 Nilima - Goddess of apricots and channels
 Brahma - Demi-God of smooth and nice
@@ -45,7 +45,7 @@ Karna - God of rulers, poems, and vassals
 Chetana - Demi-Goddess of adjoining, crossing, describing, and inspiring
 Jitendra - God of archers and dishes
 
-GENERATION 7
+**GENERATION 7**
 
 Mukesh - Demi-God of comrades, though, hearts, and parables
 Akhila - Goddess of citizens and dancers
@@ -63,7 +63,7 @@ Amit - Demi-God of up, sour, and authors
 Ananda - Demi-Goddess of blacksmiths, glances, and invitations
 Madhukar - Demi-God of slavers and sometimes
 
-GENERATION 8
+**GENERATION 8**
 
 Anuj - Demi-God of raspberries, seasoning, and apples
 Kalidasa - Demi-God of hues and specialists
@@ -84,7 +84,7 @@ Kaur - Demi-Goddess of garrisons and generals
 Anupama - Goddess of baking, roasting, and eating
 Gautam - Demi-God of societies and smiles
 
-GENERATION 9
+**GENERATION 9**
 
 Manisha - Demi-Goddess of agencies, companies, consumers, and campaigns
 Bodhi - Divine Being of apologies, sentiments, and attentions
