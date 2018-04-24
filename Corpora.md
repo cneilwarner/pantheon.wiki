@@ -1,4 +1,4 @@
-# Corpora
+# What are they?
 
 The pantheon-generator package comes with [6 corpora](https://github.com/carawarner/pantheon/tree/master/pantheon/data/tokens). Each one is
 a collection of tokenized texts from which related words will be pulled when 
