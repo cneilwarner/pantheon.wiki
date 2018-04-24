@@ -12,7 +12,7 @@ they are:
 1. Plants and Animals
 1. Sci-Fi
 
-Find example output for each pool [here]().
+Find example output for each pool [here](https://github.com/carawarner/pantheon/wiki/Example-Output).
 
 **How Tos...**
 
